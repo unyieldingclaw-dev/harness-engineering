@@ -1,7 +1,7 @@
 # Harness Engineering
 
 <p align="center">
-  <img src="assets/branding/logo-1024.png" alt="Harness Engineering — Investigate, Validate, Improve" width="280" />
+  <img src="assets/branding/approved-interlock-master.png" alt="Harness Engineering — Blue-and-silver Interlock emblem" width="280" />
 </p>
 
 Engineering principles, patterns, and reference implementations for designing, auditing, and optimizing AI harnesses.

@@ -1,0 +1,44 @@
+# Ryan Doser & Aaron Makelky — Subscription Utilization and Multi-Provider Coordination
+
+**Review date:** 2026-12-11  
+**Source:** What is the Best $100 AI Subscription? (Google vs Claude vs ChatGPT) — https://www.youtube.com/watch?v=pfC6zRmFkUQ  
+**Evidence:** User-supplied transcript (0:00–41:45), current vendor documentation; no local execution or controlled comparison performed.  
+**Disposition:** REINFORCE / EXTEND / ASSESS within existing model-tiering, supervised orchestration and resource-efficiency research. No implementation authorization.
+
+## Source observations
+
+- 03:28–06:32: Doser considers T3 Code as a shared coding-agent workspace; Makelky discusses Herdr and agent coordination. Neither provides comparative engineering performance data.
+- 07:23–10:33: Doser proposes diversified subscriptions, premium planning/coordination and cheaper workers.
+- 11:21–12:51 and 17:17–21:14: Makelky proposes portable external knowledge and inexpensive coordination dispatching premium task specialists.
+- 24:34–25:51: Codex is described as useful for computer/browser/file interaction. This is a practitioner report, not proof it should be restricted to that role.
+- 34:53–36:34: Both suggest assigning models by task. Subscription recommendations depend on their marketing workloads and are not transferable as plan rankings. Affiliate incentives are disclosed; pricing, model comparisons, rate-limit anecdotes and claimed credit inflation are not independently established by the transcript.
+
+## Reconciliation with existing HE research
+
+- [Model-Tiered Workflows & Independent Factory Assurance](../Model-Tiered%20Workflows%20%26%20Independent%20Factory%20Assurance%20%E2%80%94%202026-09-24.md): REINFORCE workload fitness, capability step-down, calibrated independent acceptance, and least-general sufficient mechanism. The competing premium-versus-cheap coordinator proposals are hypotheses, not a reason to hardcode a planner/worker hierarchy.
+- [Supervised Agent Orchestration & Effect Verification](../Supervised%20Agent%20Orchestration%20%26%20Effect%20Verification%20%E2%80%94%202026-09-21.md): REINFORCE explicit task ownership, authoritative attempts, verified outcomes, and distinction between handoff and supervision.
+- [Bounded Execution Envelopes](../Bounded%20Execution%20Envelopes%20%E2%80%94%202026-09-22.md): REINFORCE external enforcement of permissions, limits and stop conditions.
+- [Local Inference Capacity, Context Headroom & Runtime Fitness](../Local%20Inference%20Capacity%2C%20Context%20Headroom%20%26%20Runtime%20Fitness%20%E2%80%94%202026-09-24.md): REINFORCE exact execution configuration and local workload fit.
+- [Traycer](Traycer.md): ASSESS T3 Code against existing coordination-workspace prior art, rather than create a separate control-plane initiative.
+
+## Material new assessment candidates
+
+1. **T3 Code (ASSESS):** [Project](https://github.com/pingdotgg/t3code), [documentation](https://t3.codes/docs), [delegation](https://t3.codes/docs/subagents), [usage](https://t3.codes/docs/usage), [FAQ](https://t3.codes/docs/faq). Documents multi-provider threads, worktrees, cross-provider delegation, Windows installation, usage aggregation and limits. The documented quota/usage surface is a potential substitute for a standalone dashboard for some users. It is not a complete local inference solution. Its usage history retention, exclusions, account matching, data access, credential handling and worktree lifecycle need inspection; optional pooled quota sources and reset actions are not part of a read-only supported-interface evaluation. Vendor claims are not runtime verification.
+2. **Herdr (PARK / ASSESS if terminal management friction exists):** [Windows support](https://herdr.dev/tui/docs/windows-beta/), [agents](https://herdr.dev/tui/docs/agents/). Agent-aware terminal multiplexer, not inherently an independent acceptance mechanism. Windows compatibility and agent status semantics must be tested if needed.
+3. **Native supported provider boundaries (EXTEND):** [Antigravity FAQ](https://antigravity.google/docs/faq/) explicitly permits supported invocation of the unmodified CLI/ACP harness as a tool or subagent, not raw-model proxying or credential pooling. [Claude legal/compliance](https://code.claude.com/docs/en/legal-and-compliance) distinguishes ordinary individual use from third-party products and credential intermediation. [Codex App Server](https://learn.chatgpt.com/docs/app-server) and [authentication](https://learn.chatgpt.com/docs/auth) describe supported integration/sign-in. Verify current provider terms, runtime and account entitlement for each specific integration; never infer authorization from a frontend vendor's claim.
+4. **Subscription capacity-aware utilization (EXTEND):** Existing paid access has a fixed fee but scarce quota, reset windows and opportunity cost. Optimize verified task outcomes per constrained resource; do not equate API-equivalent token price with actual subscription expenditure. Do not create work to consume unused capacity. A quota exhaustion signal is not a quality signal; do not silently lower assurance requirements to fit quota.
+5. **Computer use (ASSESS):** [Codex computer use](https://learn.chatgpt.com/docs/computer-use) documents Windows and macOS support with rollout and environment constraints. Use deterministic file/shell interfaces first; reserve GUI execution for tasks requiring it and verify observable effects. No unattended machine or agent required.
+6. **Metered API access (PARK):** [OpenRouter pricing](https://openrouter.ai/pricing) documents credit purchase fees and routing/privacy options. API access is separate from subscription entitlement; assess only if a specific verified workload gap warrants incremental cost. No gateway, pooled credentials or automatic overage proposal.
+
+## Smallest useful assessment
+
+- Establish existing-workflow baseline with a small number of completed, repeatable engineering tasks. Reuse available calibration artifacts and known-clean/known-defect fixtures. No new telemetry platform.
+- Compare one alternative execution configuration at a time under equivalent acceptance conditions. Test local structured extraction and bounded implementation separately from independent semantic assurance. Deterministic code owns parse/validation/hash/test facts.
+- Record candidate commit/fixture, actual provider/model/effort/runtime, outcome, false positives/missed defects where applicable, elapsed time, retry/escalation, available quota observations and operator intervention. Missing provider data stays unavailable. Never compare cross-provider quota percentages as equivalent units.
+- Accept only when required behavior and independent verification survive, with a measurable improvement in a relevant constraint. Stop on insufficient evidence, safety/authority regression, or lack of material benefit.
+- Evaluate T3 Code with an isolated disposable personal repository before any adoption; validate native instructions/hooks/gates, worktree retention/recovery, account isolation and supported auth/usage provenance. Do not enable remote access, credential pooling, automatic delegation or extra billing by default. Compare dashboard coverage against existing read-only requirements before investing in duplicate capabilities.
+- Prefer explicit human-owned routing and native harness handoffs first. A custom router, persistent supervisor or extra subscription remains parked until repeated observed friction establishes need.
+
+## Ownership and status
+
+HE owns transferable research. Application owners retain implementation decisions. Preserve provider-independent project truth, independent assurance, read-only observation boundaries, and personal/organizational separation. No private operational details are included here. No synthesis changes needed yet: existing research covers the architectural principles. Tool-specific claims and subscription capacity economics are captured for a bounded follow-up assessment. No experiments, installs, migrations, architecture changes or purchases performed.

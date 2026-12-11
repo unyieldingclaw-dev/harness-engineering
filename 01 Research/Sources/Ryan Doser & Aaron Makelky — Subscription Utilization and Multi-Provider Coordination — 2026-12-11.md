@@ -2,7 +2,7 @@
 
 **Review date:** 2026-12-11  
 **Source:** What is the Best $100 AI Subscription? (Google vs Claude vs ChatGPT) — https://www.youtube.com/watch?v=pfC6zRmFkUQ  
-**Evidence:** User-supplied transcript (0:00–41:45), current vendor documentation; no local execution or controlled comparison performed.  
+**Evidence:** User-supplied transcript (0:00–41:45), vendor documentation, and subsequent owner-reported local verification of the Antigravity usage interface (see follow-up). No HE-controlled comparative evaluation performed.  
 **Disposition:** REINFORCE / EXTEND / ASSESS within existing model-tiering, supervised orchestration and resource-efficiency research. No implementation authorization.
 
 ## Source observations
@@ -39,6 +39,19 @@
 - Evaluate T3 Code with an isolated disposable personal repository before any adoption; validate native instructions/hooks/gates, worktree retention/recovery, account isolation and supported auth/usage provenance. Do not enable remote access, credential pooling, automatic delegation or extra billing by default. Compare dashboard coverage against existing read-only requirements before investing in duplicate capabilities.
 - Prefer explicit human-owned routing and native harness handoffs first. A custom router, persistent supervisor or extra subscription remains parked until repeated observed friction establishes need.
 
+## Follow-up — Antigravity native usage interface (2026-12-11)
+
+**Disposition:** ASSESS — native capability locally verified by the application owner; replacement recommended pending bounded implementation assessment. REINFORCE native-capability discovery and provider-owned observation.
+
+The earlier third-party documentation lead was investigated in the owning personal application lane. The owner reports Antigravity CLI 1.5.29 installed, successful inspection of `agy usage --help`, and successful execution of `agy usage --json` (exit 0). All four expected capacity buckets were returned; reported inference turns and tokens were zero for the observed execution. The application-side assessment reports that the existing parser accepted all four buckets using a reconstructed fixture with relevant native response fields. The fixture is not a raw end-to-end capture. HE has not independently rerun the CLI or parser. This observation does not establish universal zero quota consumption, provider-wide availability, or production integration correctness.
+
+The previous approach used a print-mode slash command. A dedicated native command is a credible simpler acquisition candidate without a new provider architecture, external dependency, credential copying or fallback acquisition mechanism. No replacement has been implemented or authorized by this source record.
+
+The application-side assessment also identified a semantic defect: omitted reset timestamps were classified as unrecognized rather than not reported. Missing optional source data must remain distinct from malformed or unrecognized values; neither implies a zero value or a known reset time.
+
+**Transferable HE lessons:** third-party tools can reveal supported native capabilities without requiring adoption of the tool; verify discovery against the installed runtime before selecting a replacement; distinguish provider-reported consumption from independently established quota effects; reuse existing parsers only after contract and semantic validation. The owning application retains responsibility for the bounded implementation assessment, regression tests and any subsequent implementation. Broader T3 Code workspace/dashboard assessment remains open and independent.
+
+
 ## Ownership and status
 
-HE owns transferable research. Application owners retain implementation decisions. Preserve provider-independent project truth, independent assurance, read-only observation boundaries, and personal/organizational separation. No private operational details are included here. No synthesis changes needed yet: existing research covers the architectural principles. Tool-specific claims and subscription capacity economics are captured for a bounded follow-up assessment. No experiments, installs, migrations, architecture changes or purchases performed.
+HE owns transferable research. Application owners retain implementation decisions. Preserve provider-independent project truth, independent assurance, read-only observation boundaries, and personal/organizational separation. No private operational details are included here. No synthesis changes needed yet: existing research covers the architectural principles. Tool-specific claims and subscription capacity economics are captured for a bounded follow-up assessment. No HE-side installs, migrations, architecture changes or purchases performed. The application-owner native command verification is recorded above.

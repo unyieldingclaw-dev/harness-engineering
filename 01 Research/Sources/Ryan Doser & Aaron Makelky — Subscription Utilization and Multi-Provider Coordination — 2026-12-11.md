@@ -3,7 +3,7 @@
 **Review date:** 2026-12-11  
 **Source:** What is the Best $100 AI Subscription? (Google vs Claude vs ChatGPT) — https://www.youtube.com/watch?v=pfC6zRmFkUQ  
 **Evidence:** User-supplied transcript (0:00–41:45), vendor documentation, and subsequent owner-reported local verification of the Antigravity usage interface (see follow-up). No HE-controlled comparative evaluation performed.  
-**Disposition:** REINFORCE / EXTEND / ASSESS within existing model-tiering, supervised orchestration and resource-efficiency research. No implementation authorization.
+**Disposition:** REINFORCE / EXTEND / ASSESS within existing model-tiering, supervised orchestration and resource-efficiency research. No implementation authorization. The dated December 12 follow-ups supersede earlier implementation and coordination-tool candidate dispositions.
 
 ## Source observations
 
@@ -52,6 +52,16 @@ The application-side assessment also identified a semantic defect: omitted reset
 **Transferable HE lessons:** third-party tools can reveal supported native capabilities without requiring adoption of the tool; verify discovery against the installed runtime before selecting a replacement; distinguish provider-reported consumption from independently established quota effects; reuse existing parsers only after contract and semantic validation. The owning application retains responsibility for the bounded implementation assessment, regression tests and any subsequent implementation. Broader T3 Code workspace/dashboard assessment remains open and independent.
 
 
+### Implementation follow-up — 2026-12-12
+
+**Disposition:** REINFORCE native-capability adoption; operational acceptance remains application-owned.
+
+The application subsequently reports implementation of the dedicated native usage interface, correction of missing-data semantics, and passing regression tests. HE has not independently inspected the implementation or rerun those tests. Owner live operational acceptance remains outstanding.
+
+This advances the application-reported status beyond implementation assessment without establishing production reliability, quantified resource savings, or zero subscription consumption.
+
+Preserve the earlier interface-verification evidence and its limitations. The owning application retains responsibility for integration compatibility, regression evidence and operational acceptance.
+
 ## Follow-up — T3 Code screening and coordination alternatives (2026-12-11)
 
 **Disposition:** ASSESS selectively; no adoption or installation recommendation yet.
@@ -64,6 +74,20 @@ The application-side assessment also identified a semantic defect: omitted reset
 
 **Next gate:** inventory the actual local Git executable/version read-only; inspect provider-specific acquisition and installed-release identity before any isolated trial. Compare only against demonstrated requirements. No active repositories, worktrees or local inference capacity need to be disturbed. No broad replacement claim, install, migration or new research initiative authorized. Evidence: documentation, source excerpt and upstream issue/merged-PR report; not an independent pinned-source audit or local execution test.
 
+## Follow-up — Coordination-tool investment disposition (2026-12-12)
+
+**Disposition:** PARK coordination-workspace adoption, installation and comparative trials.
+
+Subsequent bounded personal engineering evaluations reported sufficient artifact-based continuity, cross-harness access and contribution handoff for current requirements. These results do not establish autonomous routing, universal runtime compatibility or comprehensive operational reliability.
+
+No specific unmet requirement currently justifies adopting another coordination workspace. Retain T3 Code and other coordination tools as research references rather than implementation candidates. Reopen evaluation only when a demonstrated operational gap cannot be addressed proportionately through existing supported capabilities.
+
+The earlier proposed environment inventory and isolated-trial gate are deferred, not active next actions.
+
+Preserve native provider interfaces, application ownership, independent assurance, bounded authority and subscription-capacity measurement semantics. No shared runtime, credential pooling, additional subscription or automatic routing is proposed.
+
+See [Harness Portability, Exit Cost & Inspectability](../Harness%20Portability%2C%20Exit%20Cost%20%26%20Inspectability%20%E2%80%94%202026-09-24.md) for the related interoperability finding.
+
 ## Ownership and status
 
-HE owns transferable research. Application owners retain implementation decisions. Preserve provider-independent project truth, independent assurance, read-only observation boundaries, and personal/organizational separation. No private operational details are included here. No synthesis changes needed yet: existing research covers the architectural principles. Tool-specific claims and subscription capacity economics are captured for a bounded follow-up assessment. No HE-side installs, migrations, architecture changes or purchases performed. The application-owner native command verification is recorded above.
+HE owns transferable research. Application owners retain implementation decisions. Preserve provider-independent project truth, independent assurance, read-only observation boundaries, and personal/organizational separation. No private operational details are included here. The December 12 portability follow-up reinforces the existing architectural principles. Tool-specific claims and subscription capacity economics are captured for a bounded follow-up assessment. No HE-side installs, migrations, architecture changes or purchases performed. The application-owner native command verification is recorded above.

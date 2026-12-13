@@ -211,6 +211,14 @@ This does **not** imply that every runtime event belongs in Git or Markdown.
 
 Store only durable facts whose survival materially improves recovery, portability, reproducibility, or verification.
 
+### Interoperability follow-up — 2026-12-12
+
+A bounded personal engineering evaluation reported successful retrieval of a common Markdown artifact through multiple engineering harnesses. Access behavior differed between runtime configurations, despite the artifact remaining portable. The cause of the observed runtime-access difference was not isolated.
+
+**REINFORCE:** Artifact portability does not guarantee runtime-access portability or behavioral equivalence. Validate access through the actual supported execution environment and authority boundary. Do not attribute configuration-dependent behavior to model selection without controlled evidence.
+
+No universal adapter, provider router or shared orchestration dependency is implied.
+
 ---
 
 # 4. Inspectability is a portability aid

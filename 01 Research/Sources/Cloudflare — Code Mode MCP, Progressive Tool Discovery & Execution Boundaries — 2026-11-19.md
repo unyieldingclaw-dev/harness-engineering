@@ -25,7 +25,7 @@ For a modest number of existing tools, the appropriate baseline is direct, expli
 
 **Recording limits:** The supplied screen capture is about 102 seconds, primarily animated slides and subtitles. It demonstrates a narrative, not a reproducible environment, code audit, or evaluation result. No source ZIP, configuration, or installed artifact was supplied or executed.
 
-## 2. Separate the three implementation patterns
+## 2. Separate the implementation patterns
 
 There are **not just two choices** (“native MCP bad; Code Mode good”).
 
@@ -113,7 +113,7 @@ Source: https://research.checkpoint.com/2026/when-agentic-glue-melts/
 - It can **amplify** scope errors: a mistaken model-written loop can affect numerous resources. Host authorization must be narrower than the generic tool identity.
 - Useful common principle: **progressive disclosure plus explicit source/authority boundaries**. A discovery response conveys information about *what is possible*, not permission to *do it*.
 
-## 7. Bounded transfer assessment
+## 7. Bounded transfer assessment (November 19 snapshot)
 
 | Context | Observed need | Candidate lesson | Disposition |
 | --- | --- | --- | --- |
@@ -137,7 +137,7 @@ Do not implement this test merely because the technology exists. Start by inspec
 6. **Control:** same model, task definitions, data snapshot, authorization and result requirements; repeat runs rather than single demos. Include no-op or denied-call control to test security.
 7. **Decision:** only adopt if measurable *end-to-end* gain exceeds new runtime, sandbox, audit, approval and provider compatibility costs **without accuracy or permission regression**.
 
-**Stop condition:** if there are fewer than about ten frequently used small native tools, a finite/compact schema set, or no demonstrated context/tool-selection pressure, do not add Code Mode. This is an engineering heuristic, not a proven threshold.
+**Stop condition:** retain a compact native interface when no material context, tool-selection or repeated-result-transfer problem is demonstrated. The earlier roughly ten-tool heuristic is not an adoption threshold; actual workload, authority and end-to-end cost control the decision. See the dated follow-up below.
 
 ## 9. Follow-up research questions (not backlog commitments)
 
@@ -146,7 +146,7 @@ Do not implement this test merely because the technology exists. Start by inspec
 3. Can the specific provider support bound result-size and error completeness guarantees without extra infrastructure?
 4. Under what *measured* Work catalog size and enterprise approval model would a code-execution proxy be acceptable, compared with narrow approved integrations?
 
-These questions authorize further source research, **not** code/connector work.
+These are research questions, not authorization for further research execution or code/connector work.
 
 ## 10. Primary sources and provenance
 
@@ -161,11 +161,53 @@ These questions authorize further source research, **not** code/connector work.
 9. **Check Point Research**, *When Agentic Glue Melts* (Aug 7, 2026). https://research.checkpoint.com/2026/when-agentic-glue-melts/ — coordinated disclosure and production-patched sandbox vulnerabilities.
 10. User-supplied ~102-second screen recording; frames examined at regular intervals and compared against first-party docs. No direct provenance or factual claim from the video beyond its visible narrative is assumed.
 
+## 11. December 15 follow-up — programmatic composition, native-first selection and evidence economics
+
+The December 15 research follow-up extends the November 19 snapshot; it does not replace the historical vendor comparison or security evidence. **ADOPT** the bounded mechanical-composition principle; **ASSESS** available native programmatic tool calling (PTC) only for demonstrated workload fit; **MONITOR** provider evolution; **PARK** additional runtimes and API migration; **REJECT** a universal gateway. No implementation or benchmark was performed for this follow-up.
+
+### F01–F02 — Separate mechanisms and prefer the smallest existing execution surface
+
+| Mechanism | Intended benefit | Not established by that benefit |
+| --- | --- | --- |
+| Deferred tool/schema discovery | Smaller initial context footprint | Correct discovery, fewer downstream calls or narrower permissions |
+| Programmatic composition | Fewer model-mediated steps between mechanical operations | Transactional effects, fewer downstream requests or lower cost |
+| Result reduction | Less intermediate data returned to the model | Evidence completeness or correct filtering |
+| Existing tested workflow | Repeatable logic and understood failure semantics | Correctness under changed inputs, revisions or environments |
+
+Prefer explicit direct tools for small or approval-sensitive tasks; supported deferred discovery for catalog pressure; native batch endpoints for compatible operations; existing tested scripts for stable mechanical work; then eligible native PTC for variable, mechanically composable read stages. Retain model judgment for semantic decisions, authorization and acceptance. Server-side Code Mode and host-side PTC are distinct, compatible patterns; ordinary scripts may have broader OS/network authority. Generated code is not automatically deterministic assurance or an improvement over a tested procedure.
+
+### F03 — Provider capabilities are surface-specific (documentation assessed December 15, not installed-runtime verification)
+
+- **Claude Code / Anthropic:** documented deferred MCP loading on eligible deployments can fall back to eager loading through gateway compatibility paths. Messages API PTC is a separate capability: generated Python calls explicitly enabled tools, client-owned calls still require client execution and returned results, and model, pricing and data-retention constraints apply. API eligibility does not establish equivalent subscription behavior. Sources: https://code.claude.com/docs/en/mcp#scale-with-mcp-tool-search ; https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling .
+- **OpenAI:** the documented Responses API PTC surface composes eligible tools in an isolated JavaScript runtime rather than a general Node.js/filesystem/network environment. Discover deferred tools before program execution; approval-sensitive operations may suspend execution. API support does not establish equivalent ChatGPT or Codex subscription capability, entitlement, existing conversation activation, connector inheritance or end-to-end data-retention guarantees. Sources: https://developers.openai.com/api/docs/guides/tools-programmatic-tool-calling ; https://developers.openai.com/api/docs/guides/tools-tool-search ; https://developers.openai.com/api/docs/guides/tools-connectors-mcp .
+- **Antigravity / Codex:** documented lazy MCP registration and schema caching in Antigravity, and native MCP in Codex, are not proof of equivalent PTC in installed CLI, IDE or app-server surfaces. Verify actual supported behavior only when material. Sources: https://antigravity.google/docs/mcp/ ; https://developers.openai.com/codex/mcp .
+- **Goose:** documented built-in Code Mode is another existing pattern to examine, not an installation recommendation. Downstream extension authority, including possible shell access, remains controlling. No runtime security audit or compatibility test was performed. Sources: https://goose-docs.ai/docs/guides/managing-tools/code-mode/ ; https://goose-docs.ai/docs/mcp/code-mode-mcp/ .
+
+These are dated documentation findings; installed versions, effective permissions, model eligibility and subscription entitlements were not revalidated. Do not change settings merely to reproduce a tutorial.
+
+### F04 — End-to-end economics and effect boundaries
+
+Anthropic's November 2025 advanced-tool-use article reports 43,588 to 27,297 tokens (about 37% fewer) on its complex research tasks; its separate code-execution article illustrates 150,000 to 2,000 tokens. These are source-reported results for different workloads, not interchangeable with Cloudflare's schema benchmark or predictions of local savings (sources 7–8 above).
+
+Count model inference passes, downstream operations, retries, elapsed time, input/output/cache tokens, runtime charges, actual expenditure and subscription allowance separately where available. A program can remove model round trips while increasing downstream fan-out. Parallelize independent work only within service capacity; keep sequential dependencies sequential. Context reduction can be useful without lower spend. Report unavailable measurements as unknown; do not infer quota or cash from token counts.
+
+Preserve per-operation authorization, explicit scope and validation outside generated code where consequential, bounded calls/time/retries/concurrency/output, source identities, pagination and complete error/unknown reporting. Treat retrieved data as untrusted; distinguish denied, unavailable, failed, partial and genuinely empty results. Keep consequential writes direct and independently authorized by default; composition is not a transaction. Reconcile uncertain effects before retrying; cancellation is not rollback. Preserve independent acceptance and existing controls. No new registry, gate or mandatory telemetry follows.
+
+### F05 — Incremental application relevance and smallest justified comparison
+
+A prior bounded internal discovery pilot compared direct inventory plus acknowledgment with redundant indicator reads plus acknowledgment over two equal-scope pairs. Direct retrieval used two rather than three calls and had about 42% lower mean elapsed time; this is an earlier small retrieval comparison, not a PTC benchmark, measured token savings or production-scale result. It supports retaining the simpler existing approach absent new evidence. If native composition is already available and repeated reads become materially costly, a candidate may enumerate complete metadata, compare stable identities and observed revisions, and retrieve selected new/changed bodies with source attribution and explicit unknowns. Never equate partial listing with unchanged state or timestamps with content hashes. Semantic reconciliation, acknowledgment and activation are separate responsibilities.
+
+Reinforce existing deterministic evidence gathering, tested application commands, source-owned acquisition/normalization and revision-bound diagnostics. PTC has not demonstrated improved defect discovery or justified replacing existing application execution. Application owners retain implementation and acceptance decisions; no application changes follow.
+
+Section 8 is a conditional comparison design, not authorized work. Inspect existing behavior first. Only with demonstrated overhead compare equivalent bounded read workloads using existing direct/native batch and supported native composition, with identical inputs, scope and expected results where practical. Include pagination, correction, duplicate and denied/partial-result cases where relevant; preserve exact identities and unknowns. Stop on omitted relevant evidence, false clean, scope expansion or unauthorized effects. Repeat only enough to distinguish practical benefit from noise. Retain the simpler baseline if benefit is unproven or maintenance and assurance cost exceed it. Do not commission a repeat discovery pilot, install a service or create a new testing framework.
+
+Integrate the lesson in existing Context Engineering, Bounded Execution Envelopes, Budgeted Side Effects, Model-Tiered Workflows and Harness Portability research as warranted; no competing doctrine or additional deliverable.
+
 ## Decision record
 
-**ADOPT (research principle):** progressive discovery, selective result return, explicit host-side operation authority, and measured end-to-end context economics.
+**ADOPT (research principle):** progressive discovery, bounded mechanical composition, selective result return, existing native batch/tested workflows first, explicit host-side operation authority, and measured end-to-end context economics. ASSESS eligible native PTC only against demonstrated need; MONITOR provider evolution.
 
-**DEFER (implementation):** a generic Code Mode gateway, Cloudflare-hosted connector, durable runtime, shared Home/Work proxy, and provider-wide routing abstraction. No demonstrated local bottleneck or corporate authorization currently supports those.
+**PARK (implementation):** additional execution frameworks, Cloudflare-hosted connectors, durable runtime and API migration. REJECT a universal gateway, shared Home/Work proxy and provider-wide routing abstraction under established evidence and authority. No demonstrated local bottleneck or corporate authorization supports those.
 
 **REJECT (claim):** “MCP is dead,” “99.9% reduction in total agent spend,” “the sandbox makes a generic execute tool safe,” or “one outward tool call implies one authorized downstream action.”
 

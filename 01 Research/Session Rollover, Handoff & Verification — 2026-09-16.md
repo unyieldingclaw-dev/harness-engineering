@@ -139,6 +139,43 @@ The successor generally does not need:
 
 ---
 
+# 3A. Continuity preserves intent, not merely information
+
+## Evidence and disposition — 2026-12-15
+
+A reported Home engineering research-session rollover recovered published artifacts and substantial coordination state, but an incomplete handoff and the successor's interpretation elevated a supporting topic over the unfinished overarching objective. The user had to correct the research direction; no incorrect implementation followed. No storage or access failure was established. This is a bounded operational counterexample, not a measured failure rate or proof that the proposed refinement works across consumers.
+
+Distinguish four outcomes:
+
+- **Artifact continuity:** required evidence remains reachable and is recovered.
+- **State continuity:** progress, decisions, blockers and commitments are recovered.
+- **Intent continuity:** the established overarching objective and its rationale are recovered, including how the current increment relates to it.
+- **Execution continuity:** the successor correctly resumes established work within applicable authority.
+
+Successful retrieval does not establish successful continuation.
+
+## Outgoing session
+
+At natural stopping points and planned handoffs, preserve or reference, where materially relevant, the overarching objective and purpose, last completed increment, unresolved investigations and decisions, intended next action and its rationale, applicable authorization boundaries, and known omissions or uncertainties. Distinguish supporting topics from primary objectives; completing an increment does not close the overarching objective. Preserve durable information in its existing owning source through authorized updates; transfer only missing or ephemeral information and reachable pointers in the existing handoff. Do not wait for a context-limit warning to preserve material changes. No competing priority source or additional mandatory artifact is implied.
+
+## Incoming session
+
+For handoff, pickup or recall, recover the established objective and distinguish completed work from outstanding work. Reconcile the handoff with authoritative project state, material subsequent evidence, actual execution state where applicable, and current authorization. Treat summaries as derived context; recency, a suggested next topic or an incomplete instruction does not independently authorize a priority change. Establish why the intended next action advances the objective, whether it remains necessary and whether it is authorized.
+
+Resolve uncertainty through reachable evidence where practical, including when the predecessor is unavailable. If evidence is incomplete or contradictory, identify the unresolved issue rather than silently selecting another objective or declaring continuity complete. Ask the owner only when material ambiguity or required authorization cannot otherwise be resolved. Preserve existing approval, session identity and application ownership boundaries; rollover grants no new authority.
+
+## Distribution and verification
+
+Use [Experience-Derived Harness Evolution](Experience-Derived%20Harness%20Evolution%20%E2%80%94%202026-09-25.md) as the existing improvement methodology: correct the owning practice, use lightweight references or minimal owner-approved local interpretations in existing instructions, and evaluate actual behavior. Distinguish availability, discoverability, adoption and demonstrated effectiveness. Canonical publication does not establish effective consumer adoption; inspect applicable instructions and conflicting guidance before claiming it.
+
+Assess the correction during naturally occurring rollovers. The protected outcome is correct continuation of the established objective and authorized work without the user reconstructing it. Retrieval, summary accuracy, acknowledgment and procedural completion are supporting evidence only. Necessary new direction or authorization is normal human oversight; safely surfacing an unresolved conflict is not proof of completed continuity. Record material successes or discrepancies through existing evidence channels when warranted. One successful transition does not establish universal effectiveness. No commissioned synthetic rollover, new gate, registry, platform or mandatory report is proposed. This informs existing HE-001 context authority, distribution and precedence, and execution/context provenance assessment within its current scope; no new deliverable or application modification is authorized.
+
+### HE principle
+
+> **Preserve the reason for continuing, not merely the information needed to continue.**
+
+---
+
 # 4. Handoff pointers require reachability
 
 A path or reference is useful only if the successor can resolve it.

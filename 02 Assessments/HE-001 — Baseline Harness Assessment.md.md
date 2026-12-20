@@ -702,4 +702,24 @@ Harness into an observability platform.
 
 ## Status
 
-IN PROGRESS
+CLOSED — baseline assessment accepted with limitations (2026-12-17).
+
+Scope: PMB as a private reference implementation (transferable findings only), public ACR at [`8bd2df179d85de441de33cc57b144a650e49e2c9`](https://github.com/unyieldingclaw-dev/ai-code-review-agent/tree/8bd2df179d85de441de33cc57b144a650e49e2c9), and prior reviewed Harness Engineering research. Private PMB source details and revision identities remain private; external readers cannot independently reproduce that portion of the assessment from public sources. This is a decision-directed source baseline, not exhaustive installed-runtime or behavioral validation.
+
+### Baseline coverage
+
+| Deliverable | Assessment finding and limitation |
+|---|---|
+| PMB surface map | Private reference experience supports existing distributed context and governance capabilities; effective installed/trusted surface not exhaustively established. |
+| ACR surface map | Independent npm distribution, CLI/MCP/command entry points, profiles, runner and result aggregation; source does not establish live runtime identity. |
+| Context inventory | Root instructions, Memory Bank, skills, task evidence and optional ACR context; actual host loading and full global instructions not measured. |
+| Deterministic/model-mediated classification | Mechanical evidence capture, validation, tool checks and aggregation differ from semantic judgment and human acceptance; retain useful separation and assess demonstrated coupling. |
+| Context supply chain | Always available, triggered, retrieved and enforced guidance may overlap; unnecessary work requires evidence. Presence is not retrieval or compliance. |
+| Skill candidates | Existing skills, provider adapters and native diagnostics first. No new central router or skill platform justified. |
+| Duplication inventory | Template-derived paths may share current or historical distribution provenance while adopter instructions, configuration, workflows and guides diverge. Shared provenance is not runtime or behavioral equivalence; private comparison details are omitted. |
+| Execution/context provenance | Existing source and evidence identities support bounded comparisons; effective model/client/configuration and historical execution details remain incompletely observable. A minimum workflow-specific metadata specification remains deferred to owner-scoped work, using the [Reproducibility / Conditions Disclosure](#reproducibility--conditions-disclosure) checklist above as reference criteria. |
+| Modular vs prescribed workflow | Independently invokable capabilities already coexist with ordered feature workflows. Preserve real dependencies; actual small-task invocation frequency and marginal cost remain unmeasured. |
+| Ownership/orchestration | PMB owns context and governance distribution; ACR owns independent assurance; application owners own implementation and acceptance; provider-native discovery/execution remains native. |
+| Distribution/precedence | Existing install/upgrade and local configuration mechanisms; precedence and adopter compatibility require owner-scoped behavioral validation where material. |
+
+The baseline supports retaining existing capabilities and correcting demonstrated deficiencies at their owning source. The application-owner-reported negative discovery results, reviewed in [Defect Discovery Effectiveness — Targeted Context, Contracts & Executable Evidence](../01%20Research/Sources/Defect%20Discovery%20Effectiveness%20%E2%80%94%20Targeted%20Context%2C%20Contracts%20%26%20Executable%20Evidence%20%E2%80%94%202026-12-11.md) (PR #45), constrain claims about semantic review improvement; they were not independently reproduced by HE and do not establish general model ineffectiveness; deterministic-first is a means toward independent, risk-appropriate assurance, not a replacement for its purpose. Persistent source size does not measure effective context. No evidence establishes that a new orchestration architecture would improve small-task handling, reduce effective context or cost, or preserve quality sufficiently to warrant implementation. Runtime routing, concurrency and precedence behavior, context effectiveness, marginal cost and independent acceptance remain incompletely evaluated. Those gaps remain explicit, not implied successes. See HE-002 for the disposition. Do not manufacture further experiments solely to mark every historical question complete; revisit when a real owner decision requires the evidence.

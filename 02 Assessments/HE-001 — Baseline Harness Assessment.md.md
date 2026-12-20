@@ -702,4 +702,24 @@ Harness into an observability platform.
 
 ## Status
 
-IN PROGRESS
+CLOSED — baseline assessment accepted with limitations (2026-12-17).
+
+Scope: public PMB `266e604f3c2aac567a5affc0c6efce960965424a` and ACR `8bd2df179d85de441de33cc57b144a650e49e2c9`, with prior reviewed Harness Engineering research. This is a decision-directed source baseline, not exhaustive installed-runtime or behavioral validation.
+
+### Baseline coverage
+
+| Deliverable | Assessment finding and limitation |
+|---|---|
+| PMB surface map | Installer, templates, commands, hooks, standards, provider configuration, CI and context lifecycle provide existing distributed capabilities; effective installed/trusted surface not exhaustively established. |
+| ACR surface map | Independent npm distribution, CLI/MCP/command entry points, profiles, runner and result aggregation; source does not establish live runtime identity. |
+| Context inventory | Root instructions, Memory Bank, skills, task evidence and optional ACR context; actual host loading and full global instructions not measured. |
+| Deterministic/model-mediated classification | Mechanical evidence capture, validation, tool checks and aggregation differ from semantic judgment and human acceptance; retain useful separation and assess demonstrated coupling. |
+| Context supply chain | Always available, triggered, retrieved and enforced guidance may overlap; unnecessary work requires evidence. Presence is not retrieval or compliance. |
+| Skill candidates | Existing skills, provider adapters and native diagnostics first. No new central router or skill platform justified. |
+| Duplication inventory | For 53 selected matching relative paths, 39 match current PMB templates, 11 match the recorded prior PMB template revision, and three differ from both; distribution provenance is not runtime or behavioral equivalence. |
+| Execution/context provenance | Existing source and evidence identities support bounded comparisons; effective model/client/configuration and historical execution details remain incompletely observable. |
+| Modular vs prescribed workflow | Independently invokable capabilities already coexist with ordered feature workflows. Preserve real dependencies; actual small-task invocation frequency and marginal cost remain unmeasured. |
+| Ownership/orchestration | PMB owns context and governance distribution; ACR owns independent assurance; application owners own implementation and acceptance; provider-native discovery/execution remains native. |
+| Distribution/precedence | Existing install/upgrade and local configuration mechanisms; precedence and adopter compatibility require owner-scoped behavioral validation where material. |
+
+The baseline supports retaining existing capabilities and correcting demonstrated deficiencies at their owning source. Existing reviewed negative results constrain claims about semantic review improvement; deterministic-first is a means toward independent, risk-appropriate assurance, not a replacement for its purpose. Persistent source size does not measure effective context. No evidence establishes that a new orchestration architecture would improve small-task handling, reduce effective context or cost, or preserve quality sufficiently to warrant implementation. Runtime routing, concurrency and precedence behavior, context effectiveness, marginal cost and independent acceptance remain incompletely evaluated. Those gaps remain explicit, not implied successes. See HE-002 for the disposition. Do not manufacture further experiments solely to mark every historical question complete; revisit when a real owner decision requires the evidence.

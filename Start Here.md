@@ -35,6 +35,8 @@ Future implementations may include:
 
 This repository is **public research**. Publish transferable, source-backed principles and approved public references—not nonpublic employer/client plans, deployment decisions, internal architecture, system names, operational details, or confidential documents. Preserve such specifics only in their owning, organization-approved access-controlled workspace. When private experience informs HE, describe the generalizable lesson without revealing or reconstructing the private implementation.
 
+Before any public write, including branch pushes, commit messages and pull request content, verify source and destination visibility and review content for unintended disclosure. Omit unapproved nonpublic details. Use proportionate author-led checks for ordinary public-source or already-generalized changes. Where a candidate materially relies on nonpublic evidence or presents nontrivial disclosure risk, obtain independent sensitivity review before the first public write using existing assurance mechanisms. Verify published content against the cleared candidate and reassess material changes before further public writes. Preserve existing independent assurance, ownership and authorization boundaries.
+
 ## Current Goal
 
 Build the foundations before building the tools.
